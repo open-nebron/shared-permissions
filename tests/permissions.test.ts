@@ -7,6 +7,7 @@ import {
   canConnectVoice,
   canManageChannels,
   canManageMessages,
+  canManageNicknames,
   canManageRoles,
   canManageSpace,
   canModerate,
@@ -122,5 +123,7 @@ describe('@nebron/permissions', () => {
     expect(canAddReactions(DEFAULT_EVERYONE_PERMISSIONS)).toBe(true);
     expect(canModerate(PermissionBits.BAN_MEMBERS)).toBe(true);
     expect(hasPermission(bitmask, PermissionBits.MANAGE_CHANNELS)).toBe(true);
+    expect(canManageNicknames(PermissionBits.MANAGE_NICKNAMES)).toBe(true);
+    expect(canManageNicknames(bitmask)).toBe(false);
   });
 });

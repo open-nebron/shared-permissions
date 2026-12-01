@@ -20,6 +20,7 @@ export const PermissionBits = {
   VIDEO: 1n << 17n,
   MUTE_MEMBERS: 1n << 18n,
   DEAFEN_MEMBERS: 1n << 19n,
+  MANAGE_NICKNAMES: 1n << 20n,
 } as const;
 
 export type PermissionValue = bigint | string | number;
@@ -242,6 +243,10 @@ export function canSpeak(perms: PermissionValue): boolean {
 
 export function canVideo(perms: PermissionValue): boolean {
   return hasPermission(perms, PermissionBits.VIDEO);
+}
+
+export function canManageNicknames(perms: PermissionValue): boolean {
+  return hasPermission(perms, PermissionBits.MANAGE_NICKNAMES);
 }
 
 export function canModerate(perms: PermissionValue): boolean {

@@ -1,6 +1,6 @@
 {
   "name": "@nebron/permissions",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Pure TypeScript Discord-style bigint permissions resolution library for Nebron Spaces",
   "type": "module",
   "main": "dist/index.js",
