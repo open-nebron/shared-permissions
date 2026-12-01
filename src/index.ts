@@ -249,6 +249,14 @@ export function canManageNicknames(perms: PermissionValue): boolean {
   return hasPermission(perms, PermissionBits.MANAGE_NICKNAMES);
 }
 
+export function canMuteMembers(perms: PermissionValue): boolean {
+  return hasPermission(perms, PermissionBits.MUTE_MEMBERS);
+}
+
+export function canDeafenMembers(perms: PermissionValue): boolean {
+  return hasPermission(perms, PermissionBits.DEAFEN_MEMBERS);
+}
+
 export function canModerate(perms: PermissionValue): boolean {
   return hasAnyPermission(
     perms,
